@@ -1,3 +1,9 @@
+## [1.4.4](https://github.com/JoaoGH/portfolio/compare/v1.4.3...v1.4.4) (2026-12-02)
+
+### 🐛 Bug Fixes
+
+* **deps:** atualizar dependências para corrigir alertas de segurança do Dependabot ([039e2f6](https://github.com/JoaoGH/portfolio/commit/039e2f6b8e3f7f8c980cfa90119c79c5bdcf4e83))
+
 ## [1.4.3](https://github.com/JoaoGH/portfolio/compare/v1.4.2...v1.4.3) (2026-11-10)
 
 ### ♻️ Code Refactoring
